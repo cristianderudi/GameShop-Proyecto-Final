@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameShop - Inicio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <div class="header-left">
+                <img src="img/Logo-game.png" alt="GameShop">
+                <span id="user-welcome" class="user-welcome"></span>
+            </div>
+            <i class="fas fa-bars menu"></i>
+            <nav>
+                <ul>
+                    <li><a href="#productos-destacados">Productos Destacados</a></li>
+                    <li><a href="#productos-estrella">Productos Estrella</a></li>
+                </ul>
+                <div class="cart-icon-container" id="cart-icon-trigger">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-counter" class="cart-counter">0</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1><span>25%</span> de descuento en juegos de playstation 4</h1>
+            <a href="#productos-destacados">Comprar</a>
+        </section>
+
+        <section id="productos-destacados" class="productos-destacados">
+            <h2>Productos Destacados</h2>
+            <div>
+                <div class="card">
+                    <img src="img/ps41-1.png" alt="Juego 1">
+                    <hr>
+                    <div class="info-carta">
+                        <p class="contado" data-name="Marvel Spider-Man">$3200</p>
+                        <p class="cuotas">12 x $266,66 sin interés</p>
+                        <p class="envio">Envío gratis</p>
+                        <button class="btn-add-cart" data-id="1" data-name="Marvel Spider-Man" data-price="3200" data-img="img/ps41-1.png">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/ps41-2.png" alt="Juego 2">
+                    <hr>
+                    <div class="info-carta">
+                        <p class="contado" data-name="Horizon Zero Dawn">$3200</p>
+                        <p class="cuotas">12 x $266,66 sin interés</p>
+                        <p class="envio">Envío gratis</p>
+                        <button class="btn-add-cart" data-id="2" data-name="Horizon Zero Dawn" data-price="3200" data-img="img/ps41-2.png">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/ps41-3.png" alt="Juego 3">
+                    <hr>
+                    <div class="info-carta">
+                        <p class="contado" data-name="God of War">$3200</p>
+                        <p class="cuotas">12 x $266,66 sin interés</p>
+                        <p class="envio">Envío gratis</p>
+                        <button class="btn-add-cart" data-id="3" data-name="God of War" data-price="3200" data-img="img/ps41-3.png">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos-estrella" class="productos-estrella">
+            <h2>Productos Estrella</h2>
+            <div class="contenedor-estrella">
+                
+                <div class="card-estrella">
+                    <div class="sillas">
+                        <h3>Silla Gamer</h3>
+                    </div>
+                    <div class="info-carta-estrella">
+                        <p class="contado">$190000</p>
+                        <p class="cuotas">12 x $15833,33 sin interés</p>
+                        <p class="envio">Envío gratis</p>
+                        <button class="btn-add-cart" data-id="4" data-name="Silla Gamer" data-price="190000" data-img="img/banner-1.png">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="card-estrella">
+                    <div class="computadoras">
+                        <h3>Computadora Gamer</h3>
+                    </div>
+                    <div class="info-carta-estrella">
+                        <p class="contado">$750000</p>
+                        <p class="cuotas">12 x $62500 sin interés</p>
+                        <p class="envio">Envío gratis</p>
+                        <button class="btn-add-cart" data-id="5" data-name="Computadora Gamer" data-price="750000" data-img="img/banner-2.png">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2>Tu Carrito</h2>
+                <span class="close-modal" id="close-modal">&times;</span>
+            </div>
+            <div id="cart-items-container" class="cart-items-container">
+                </div>
+            <div class="cart-modal-footer">
+                <div class="total-price">Total: $<span id="cart-total-value">0</span></div>
+                <button id="btn-empty-cart" class="btn-empty-cart">Vaciar Carrito</button>
+                <button id="btn-checkout" class="btn-checkout">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-brand">
+            <img src="img/Logo-game.png" alt="GameShop">
+            <a href="contacto.html" class="link-contacto">CONTACTO</a>
+        </div>
+        <div>
+            <h3>Redes sociales</h3>
+            <div class="social">
+                <a href="#" class="social-media-button"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-media-button"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-media-button"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/carrito.js"></script>
+</body>
+</html>
